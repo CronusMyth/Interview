@@ -1,0 +1,8 @@
+{
+  "name": "TalentPortal",
+  "description": "A real-time meeting platform with AI-powered transcription.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
